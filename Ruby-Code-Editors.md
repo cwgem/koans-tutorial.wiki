@@ -55,6 +55,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: no
 
+ * [Komodo Edit](http://www.activestate.com/komodo-edit)
+  * Written in: C++, C, XUL, Perl, Python, JavaScript, Tcl
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * Mozilla Public License
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
