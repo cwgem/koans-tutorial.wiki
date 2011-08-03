@@ -35,3 +35,12 @@ The List
    * Native support through included TextMate bundle
    * Syntax highlighting: yes
    * Autocomplete: partial (snippets)
+
+ * [RubyMine](http://jetbrains.com/ruby)
+   * Written in: Java
+   * Supported Operating Systems: OS X, Windows, Linux
+   * $149 for a commercial and $69 for a personal license, free for academic and FOSS use
+   * Trial version: yes, 1 month
+   * Ruby support integration type: Native
+   * Syntax highlighting: yes
+   * Autocomplete: yes (awesome)
