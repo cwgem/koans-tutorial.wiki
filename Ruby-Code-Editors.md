@@ -47,6 +47,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [SciTE](http://www.scintilla.org/SciTE.html)
+  * Written in: C++
+  * Supported Operating Systems: Windows, Linux
+  * [Python-like](http://www.scintilla.org/License.txt)
+  * Native syntax highlighting
+  * Syntax highlighting: yes
+  * Autocomplete: no
+
 **Freeware**
 
 **Commercial**
