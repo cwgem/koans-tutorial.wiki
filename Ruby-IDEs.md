@@ -60,3 +60,12 @@ The List
    * Ruby support integration type: Native
    * Syntax highlighting: yes
    * Autocomplete: yes (awesome)
+
+ * [Sublime Text 2](http://www.sublimetext.com/2)
+  * Written in: Python
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * $59
+  * Trial version: Download is fully functional, shows a nag screen occasionally 
+  * Native support for Ruby
+  * Syntax highlighting: yes
+  * Autocomplete: yes
