@@ -31,6 +31,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Nano](http://www.nano-editor.org/)
+  * Written in: C
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * GPL
+  * [nanorc syntax support](https://github.com/serialhex/nano-highlight/blob/master/ruby.nanorc)
+  * Syntax highlighting: yes
+  * Autocomplete: no
+
 **Freeware**
 
 **Commercial**
