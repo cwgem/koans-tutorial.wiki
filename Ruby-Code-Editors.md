@@ -173,3 +173,12 @@ The List
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: partial (snippets)
+
+ * [UltraEdit](http://www.ultraedit.com/)
+  * Written in: C++
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * $59.99 (Single Platform) $99.99 (Multi Platform)
+  * Trial version: yes, 30 day trial
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
