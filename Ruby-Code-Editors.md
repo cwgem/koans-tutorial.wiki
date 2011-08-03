@@ -119,7 +119,13 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: no
 
-**Freeware**
+ * [Eric4](http://eric-ide.python-projects.org/index.html)
+  * Written in: Python
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * GPLv3
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: partial (autocompletes previously typed words)
 
 **Commercial**
 
