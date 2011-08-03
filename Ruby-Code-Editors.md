@@ -93,3 +93,12 @@ The List
   * Native support for Ruby
   * Syntax highlighting: yes
   * Autocomplete: yes
+
+ * [TextPad](http://www.textpad.com/)
+  * Written in: Unknown
+  * Supported Operating Systems: Windows
+  * €16.50
+  * Trial version: yes, unrestricted for evaluation purposes
+  * Syntax support through [syn file](http://www.textpad.com/add-ons/synn2t.html)
+  * Syntax highlighting: yes
+  * Autocomplete: no
