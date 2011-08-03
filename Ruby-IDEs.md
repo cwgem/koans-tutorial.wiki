@@ -13,7 +13,7 @@ The following is a list of IDEs that can be used for Ruby development. Note whil
 The List
 --------
 
-** OpenSource **
+**OpenSource**
 
  * [Redcar](http://redcareditor.com/)
    * Written in: Ruby and Java
@@ -23,9 +23,9 @@ The List
    * Syntax highlighting: yes
    * Autocomplete: yes
 
-** Freeware **
+**Freeware**
 
-** Commercial **
+**Commercial**
 
  * [TextMate](http://macromates.com/)
    * Written in: Objective C
