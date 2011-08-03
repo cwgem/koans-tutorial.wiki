@@ -218,6 +218,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: no
 
+ * [E TextEditor](http://e-texteditor.com/)
+  * Written in: Unknown
+  * $46.95
+  * Trial version: yes, 30 days
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: partial (TextMate bundle support)
+
 **Visual Studio Integration**
 
  * [Ruby In Steel](http://www.sapphiresteel.com/Products/Ruby-In-Steel/Ruby-In-Steel-Developer-Overview)
