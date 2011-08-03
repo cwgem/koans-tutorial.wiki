@@ -220,6 +220,7 @@ The List
 
  * [E TextEditor](http://e-texteditor.com/)
   * Written in: Unknown
+  * Supported Operating Systems: Windows
   * $46.95
   * Trial version: yes, 30 days
   * Native support
@@ -228,11 +229,21 @@ The List
 
  * [Zeus Editor](http://www.zeusedit.com/)
   * Written in: Unknown
+  * Supported Operating Systems: Windows
   * $89.95
   * Trial version: yes, 45 days
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: ctags style
+
+ * [SlickEdit](http://www.slickedit.com/)
+  * Written in: Unknown
+  * Operating Systems: Mac OSX, Windows, Linux
+  * Commercial version around $299, Academic around $39
+  * Trial version: yes, 15 days
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
 
 **Visual Studio Integration**
 
