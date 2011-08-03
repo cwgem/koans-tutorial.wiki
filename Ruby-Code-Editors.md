@@ -87,6 +87,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Emacs](http://www.gnu.org/software/emacs/)
+  * Written in: C
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * GPL
+  * Ruby support through [RSense](http://cx4a.org/software/rsense/)
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
