@@ -200,3 +200,12 @@ The List
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: yes
+
+* [EditPadPro](http://www.editpadpro.com/)
+ * Written in: Unknown
+ * Supported Operating Systems: Windows
+ * $49.95
+ * Trial version: Nag screens, no spellcheck, no custom print headers
+ * Native support
+ * Syntax highlighting: yes
+ * Autocomplete: no
