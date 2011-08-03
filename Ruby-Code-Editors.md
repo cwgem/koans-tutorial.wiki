@@ -127,6 +127,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: partial (autocompletes previously typed words)
 
+ * [jEdit](http://www.jedit.org/)
+   * Written in: Java
+   * Operating Systems: Mac OSX, Windows, Linux
+   * License: GPL 2.0
+   * Plugin support through the [RubyPlugin](http://plugins.jedit.org/plugins/?RubyPlugin)
+   * Syntax highlighting: yes
+   * Autocomplete: yes
+
 **Commercial**
 
  * [TextMate](http://macromates.com/)
