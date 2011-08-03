@@ -71,6 +71,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: no
 
+ * [RDE](http://homepage2.nifty.com/sakazuki/rde_en/index.html)
+  * Written in: Delphi
+  * Supported Operating Systems: Windows
+  * Ruby License
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
