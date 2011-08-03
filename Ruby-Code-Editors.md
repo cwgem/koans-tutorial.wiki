@@ -79,6 +79,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Netbeans](http://netbeans.org/)
+  * Written in: Java
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * The CDDL and GNU Public License v.2 w/Classpath Exception
+  * Native support Pre 7.0, [Plugin support 7.0+](http://blog.enebo.com/2011/05/installing-ruby-support-on-netbeans-70.html) 
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
