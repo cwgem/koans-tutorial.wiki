@@ -23,6 +23,14 @@ The List
    * Syntax highlighting: yes
    * Autocomplete: yes
 
+ * [Aptana Studio](http://www.aptana.com/)
+  * Written in: Java
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * Aptana Public License 1.0
+  * Native through bundled plugin
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
