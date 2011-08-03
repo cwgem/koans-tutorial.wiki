@@ -191,3 +191,12 @@ The List
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: yes
+
+ * [Coda](https://www.panic.com/coda/buy.html)
+  * Written in: Objective C
+  * Supported Operating Systems: Mac OSX
+  * $99.99
+  * Trial version: yes 30 day trial
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
