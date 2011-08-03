@@ -95,6 +95,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Editra](http://editra.org/)
+  * Written in: Python
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * wxWindows License
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
