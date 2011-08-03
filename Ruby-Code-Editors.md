@@ -227,7 +227,7 @@ The List
   * Autocomplete: no
 
  * [E TextEditor](http://e-texteditor.com/)
-  * Written in: Unknown
+  * Written in: C++
   * Supported Operating Systems: Windows
   * $46.95
   * Trial version: yes, 30 days
