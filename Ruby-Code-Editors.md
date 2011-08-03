@@ -182,3 +182,12 @@ The List
   * Native Ruby support
   * Syntax highlighting: yes
   * Autocomplete: yes
+
+ * [BBEdit](http://www.barebones.com/products/bbedit/)
+  * Written in: Objective C
+  * Supported Operating Systems: Mac OSX
+  * $39.99
+  * Trial version: yes 30 day trial
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
