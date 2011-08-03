@@ -1,0 +1,37 @@
+The following is a list of IDEs that can be used for Ruby development. Note while even a simple text editor can create Ruby scripts, these applications have specific features that target Ruby development (either natively or through a plugin). Programs are listed in the following format:
+
+ * [Program](http://www.myprogram.org)
+   * Written in: (C, C++, Java, etc.)
+   * Supported Operating Systems: (Mac, Windows, Linux, etc.)
+   * License (For OpenSource or Freeware)
+   * Standard Price, Academic Price (For commercial software)
+   * Trial version: yes/no, if yes number of days (for commercial software)
+   * Ruby support integration type ( Native or [Plugin](http://pluginsite.com) )
+   * Syntax highlighting: yes/no
+   * Autocomplete: yes/no
+
+The List
+--------
+
+** OpenSource **
+
+ * [Redcar](http://redcareditor.com/)
+   * Written in: Ruby and Java
+   * Supported Operating Systems: Mac OSX, Windows, Linux
+   * License: GPLv2
+   * Native support for Ruby
+   * Syntax highlighting: yes
+   * Autocomplete: yes
+
+** Freeware **
+
+** Commercial **
+
+ * [TextMate](http://macromates.com/)
+   * Written in: Objective C
+   * Supported Operating Systems: Mac OSX
+   * €39, Free for Academic non-commercial use
+   * Trial version: yes (30 days)
+   * Native support through included TextMate bundle
+   * Syntax highlighting: yes
+   * Autocomplete: partial (snippets)
