@@ -111,6 +111,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [FreeRIDE](http://rubyforge.org/projects/freeride/)
+  * Written in: Ruby
+  * Supported Operating Systems: Windows, Linux
+  * Ruby License
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: no
+
 **Freeware**
 
 **Commercial**
