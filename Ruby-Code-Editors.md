@@ -103,6 +103,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Arcadia](http://arcadia.rubyforge.org/)
+  * Written in: Ruby tcl/tk
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * Ruby License
+  * Native Ruby support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
