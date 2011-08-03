@@ -135,6 +135,14 @@ The List
    * Syntax highlighting: yes
    * Autocomplete: yes
 
+ * [gedit](http://projects.gnome.org/gedit/)
+   * Written in: C
+   * Operating Systems: Mac OSX, Windows, Linux
+   * License: GPL
+   * Native syntax support
+   * Syntax highlighting: yes
+   * Autocomplete: no
+
 **Commercial**
 
  * [TextMate](http://macromates.com/)
