@@ -209,3 +209,20 @@ The List
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: no
+
+**Visual Studio Integration**
+
+ * [Ruby In Steel](http://www.sapphiresteel.com/Products/Ruby-In-Steel/Ruby-In-Steel-Developer-Overview)
+  * Written in: C#
+  * $249
+  * Trial version: yes, 60 days
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: no
+
+ * [IronRuby](http://ironruby.codeplex.com/)
+   * Written in: C#
+   * License: Apache License
+   * Native support for Ruby
+   * Syntax highlighting: yes
+   * Autocomplete: yes
