@@ -158,3 +158,12 @@ The List
   * Syntax support through [syn file](http://www.textpad.com/add-ons/synn2t.html)
   * Syntax highlighting: yes
   * Autocomplete: no
+
+ * [InType](http://intype.info/)
+  * Written in: C++
+  * Supported Operating Systems: Windows
+  * Currently free, planned $25-$45 price tag
+  * Trial version: planned 30 day trial
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: partial (snippets)
