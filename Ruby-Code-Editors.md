@@ -63,6 +63,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Notepad++](http://notepad-plus-plus.org/)
+  * Written in: C++
+  * Supported Operating Systems: Windows
+  * GPL
+  * Native Ruby syntax highlight support
+  * Syntax highlighting: yes
+  * Autocomplete: no
+
 **Freeware**
 
 **Commercial**
