@@ -39,6 +39,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: no
 
+ * [Vim](http://www.vim.org/)
+  * Written in: C
+  * Supported Operating Systems: Mac OSX, Windows, Linux
+  * Charityware (GPL Compatible)
+  * [vim-ruby plugin](https://github.com/vim-ruby/vim-ruby)
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Freeware**
 
 **Commercial**
