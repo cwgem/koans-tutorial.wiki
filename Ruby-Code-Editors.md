@@ -226,6 +226,14 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: partial (TextMate bundle support)
 
+ * [Zeus Editor](http://www.zeusedit.com/)
+  * Written in: Unknown
+  * $89.95
+  * Trial version: yes, 45 days
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: ctags style
+
 **Visual Studio Integration**
 
  * [Ruby In Steel](http://www.sapphiresteel.com/Products/Ruby-In-Steel/Ruby-In-Steel-Developer-Overview)
