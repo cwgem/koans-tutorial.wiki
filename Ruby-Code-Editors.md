@@ -253,6 +253,15 @@ The List
   * Syntax highlighting: yes
   * Autocomplete: yes
 
+ * [Turbo Ruby](http://www.embarcadero.com/products/turboruby)
+  * Written in: Java
+  * Operating Systems: Mac OSX, Windows, Linux
+  * $49, Contact for Academic pricing
+  * Trial version: yes, 30 days
+  * Native support
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+
 **Visual Studio Integration**
 
  * [Ruby In Steel](http://www.sapphiresteel.com/Products/Ruby-In-Steel/Ruby-In-Steel-Developer-Overview)
