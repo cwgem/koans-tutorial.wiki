@@ -164,7 +164,7 @@ The List
    * Autocomplete: yes (awesome)
 
  * [Sublime Text 2](http://www.sublimetext.com/2)
-  * Written in: Python
+  * Written in: C++, Objective-C (Cocoa Integration), Python (Plugins)
   * Supported Operating Systems: Mac OSX, Windows, Linux
   * $59
   * Trial version: Download is fully functional, shows a nag screen occasionally 
