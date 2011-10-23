@@ -143,6 +143,14 @@ The List
    * Syntax highlighting: yes
    * Autocomplete: no
 
+ * [Cream](http://cream.sourceforge.net/featurelist.html)
+   * Written in: C & Vimscript
+   * Operating Systems: GNU/Linux, FreeBSD, Windows 95-XP
+   * License: GPL
+   * Syntax highlighting: 350+ languages
+   * Autocomplete: word completion, Vim omni completion
+   * based on Vim
+
 **Commercial**
 
  * [TextMate](http://macromates.com/)
@@ -261,6 +269,15 @@ The List
   * Native support
   * Syntax highlighting: yes
   * Autocomplete: yes
+
+ * [Vico](http://www.vicoapp.com/)
+  * Written in: Objective-C, Nu
+  * Operating Systems: OS X 10.6.6
+  * $39.99
+  * Trial version: yes
+  * Syntax highlighting: yes
+  * Autocomplete: yes
+  * Uses TextMate bundles
 
 **Visual Studio Integration**
 
